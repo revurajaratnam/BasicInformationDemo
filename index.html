@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>webpage.com</title>
+    <link rel="stylesheet" href="ssl.css">
+</head>
+
+<body id="bag" align="center">
+    <form action="Response for youre details">
+        <div class="row">
+        Firstname:<input type="text" id="firstname"> </div>
+        <div class="row">
+        Lastname:<input type="text" id="lastname"></div>
+        <div class="row">
+        E-mail Id:<input type="text" id="email"></div>
+        <hr>
+        
+        
+        <label> Qualification:</label> 
+       <input type="text" list="Qualification" id="q">
+        <datalist id="Qualification">
+            <option value="Master of computer applications"> </option>
+            <option value="Master of business administration"></option>
+            <option value="Master of English/telugu/computers"></option>
+            <option value="Master of arts"></option>
+            <option value="Other"></option>
+        </datalist>
+        
+       <label> Place: </label> 
+       <input type="text" id="place">
+         <label> Veihcle:</label>
+       <input type="text" list="Veihcle" id="v">
+        <datalist id="Veihcle">
+            <option value="Bike" id="b"></option>
+            <option value="Car" id="c"></option>
+            <option value="Truck" id="t"></option>
+            <option value="other">
+                Enter vehicle name:<input type="text" id="customname">
+            </option>
+        </datalist> <br> <br> 
+        <label> Cost of range for bikes:</label>
+        <input type="text" list="bprices" id="bprice">
+        <datalist id="bprices">
+            <option value="50k -1 lakh"></option>
+            <option value="1lakh -2 lakh"></option>
+            <option value="2lakh -too expensive prices"></option>
+        </datalist>
+        <label> Cost of range for cars:</label>
+        <input type="text" list="cprices" id="cprice">
+        <datalist id="cprices">
+            <option value="7lakhs -10lakhs"></option>
+            <option value="10lakhs -50lakhs"></option>
+            <option value="50lakhs - 1cr"></option>
+            <option value="Please visit my showroom"></option>
+        </datalist >
+        <label> Cost of range for trucks:</label>
+        <input type="text" list="tprices" id="tprice">
+        <datalist id="tprices">
+            <option value="30lakhs -70 lakhs"></option>
+            <option value="70lakhs - 1cr"></option>
+            <option value="1cr to 3cr"></option>
+            <option value="Please visit my showroom"></option>
+        </datalist>
+        <script>
+           function chooseoption(){
+                const userpreference=document.getElementById("v").value;
+                let visit="";
+                if(userpreference==="Bike"){
+                    visit="https://www.autodealz.in/";
+                 }else if(userpreference==="Car"){
+                    visit="https://www.rangerover.com/en-in/range-rover/index.html?ds_a_caid=20901750616&a_caid=20901750616&ds_engine=google&gclsrc=aw.ds&gad_source=1&gad_campaignid=20901750616&gbraid=0AAAAADSKlQsbUNQEvqWCzXJv9LZAQMqag&gclid=Cj0KCQiA7-rMBhCFARIsAKnLKtBo7Zp5MlFciMBaMPg2CJqIZ_24b3Xj-6dfuSN1KBnMBhev7FvhsP4aAqOJEALw_wcB";
+                }else if(userpreference==="Truck"){
+                    visit="https://trucks.tractorjunction.com/en/dealers/telangana/hyderabad";
+                }else{
+                    document.write("<h1>selected other..!Contact Our showroom Thank you..! </h1>")
+                }
+                window.location.href=visit;
+           }
+        </script>
+    </form>
+    <button type="button" onclick="chooseoption()"> Submit details </button>
+</body>
+
+</html>
